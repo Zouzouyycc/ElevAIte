@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activity.UpdatepwActivity">
+
+    <ImageView
+        android:id="@+id/back_tv"
+        android:layout_width="37dp"
+        android:layout_height="27dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/back"
+        android:adjustViewBounds="true"/>
+    <TextView
+        android:id="@+id/forgetpw_tv"
+        android:layout_marginTop="150dp"
+        android:layout_marginLeft="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="忘记密码"
+        android:textColor="#000000"
+        android:textSize="20dp"/>
+    <EditText
+        android:id="@+id/account_et"
+        android:layout_marginRight="20dp"
+        android:layout_marginLeft="20dp"
+        android:hint="请输入您的账号"
+        android:layout_marginTop="30dp"
+        android:layout_below="@+id/forgetpw_tv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <EditText
+        android:id="@+id/newconfidentiality_et"
+        android:password="true"
+        android:layout_marginRight="20dp"
+        android:layout_marginLeft="20dp"
+        android:hint="请输入您的密保"
+        android:layout_marginTop="30dp"
+        android:layout_below="@+id/account_et"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <EditText
+        android:id="@+id/newpassword_et"
+        android:password="true"
+        android:layout_marginRight="20dp"
+        android:layout_marginLeft="20dp"
+        android:hint="请输入您的新密码"
+        android:layout_marginTop="30dp"
+        android:layout_below="@+id/newconfidentiality_et"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <Button
+        android:id="@+id/updata_btn"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginTop="50dp"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@+id/newpassword_et"
+        android:layout_marginRight="30dp"
+        android:layout_marginLeft="30dp"
+        android:gravity="center"
+        android:text="确  认  修  改"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="#1ebfe7"
+        android:textColor="#ffffff"
+        />
+</RelativeLayout>

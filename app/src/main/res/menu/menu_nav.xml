@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_interaction"
+        android:title="互动"
+        android:icon="@drawable/interaction"
+        />
+    <item
+        android:id="@+id/menu_explore"
+        android:title="探索"
+        android:icon="@drawable/explore"
+        />
+    <item
+        android:id="@+id/menu_home"
+        android:title="首页"
+        android:icon="@drawable/home"
+        />
+    <item
+        android:id="@+id/menu_course"
+        android:title="课程"
+        android:icon="@drawable/course"
+        />
+    <item
+        android:id="@+id/menu_me"
+        android:title="我的"
+        android:icon="@drawable/me"
+        />
+</menu>

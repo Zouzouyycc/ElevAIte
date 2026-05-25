@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activity.LoginActivity">
+    <LinearLayout
+        android:id="@+id/head_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:orientation="vertical">
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:padding="3dp"
+            android:layout_marginLeft="5dp"
+            android:adjustViewBounds="true"
+            android:src="@mipmap/logo"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="智进"
+            android:layout_marginLeft="8dp"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#1998DB"/>
+        <!--圆形图片-->
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/head_img_log"
+            android:layout_width="160dp"
+            android:layout_height="160dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:padding="10dp"
+            android:src="@drawable/avatar"
+            android:scaleType="centerCrop"
+            android:onClick="updateAvatar"
+            app:shapeAppearanceOverlay="@style/circleImageStyle"
+            app:strokeColor="@color/black"
+            app:strokeWidth="2dp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ac_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/head_layout"
+        android:layout_marginTop="20dp"
+        android:padding="30dp">
+        <TextView
+            android:id="@+id/accout_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="账号:"
+            android:textColor="@color/black"
+            android:textSize="25dp" />
+
+        <EditText
+            android:id="@+id/account_et"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="请输入您的账号"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:textSize="18dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ps_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/ac_layout"
+        android:layout_marginTop="-30dp"
+        android:padding="30dp">
+
+        <TextView
+            android:id="@+id/password_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="密码:"
+            android:textColor="@color/black"
+            android:textSize="25dp" />
+
+        <EditText
+            android:id="@+id/password_et"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:password="true"
+            android:hint="请输入您的密码"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:textSize="18dp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/forgetpw_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/ps_layout"
+        android:textColor="#1ebfe7"
+        android:layout_alignRight="@+id/ps_layout"
+        android:layout_marginRight="30dp"
+        android:layout_marginTop="-15dp"
+        android:text="忘记密码"
+        android:textSize="18dp" />
+
+    <CheckBox
+        android:id="@+id/root_cb"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/forgetpw_tv"
+        android:text="我已阅读并同意《用户服务协议》"
+        android:textSize="16sp"/>
+    <Button
+        android:id="@+id/login_btn"
+        android:layout_marginTop="25dp"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@+id/root_cb"
+        android:layout_marginRight="30dp"
+        android:layout_marginLeft="30dp"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="center"
+        android:text="登              录"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="#1ebfe7"
+        android:textColor="#ffffff"
+        />
+    <Button
+        android:id="@+id/register_btn"
+        android:layout_marginTop="30dp"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@+id/login_btn"
+        android:layout_marginRight="30dp"
+        android:layout_marginLeft="30dp"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="center"
+        android:text="注  册  账  号"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="#1ebfe7"
+        android:textColor="#ffffff"
+        />
+</RelativeLayout>

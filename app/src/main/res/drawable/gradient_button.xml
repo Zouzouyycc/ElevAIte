@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="8dp" />  <!-- 设置按钮圆角半径 -->
+    <gradient
+        android:startColor="#00837E"
+        android:endColor="#41F4FB"
+        android:angle="45"
+    />
+</shape>
